@@ -1,0 +1,16 @@
+{
+  "name": "bangun-pro-pwa",
+  "version": "1.7.1",
+  "private": true,
+  "type": "module",
+  "description": "PWA manajemen proyek kontraktor rumah yang ramah pengguna usia 50+.",
+  "scripts": {
+    "dev": "node --watch scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev-server.mjs dist",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
